@@ -7,9 +7,6 @@
   <img src="https://img.shields.io/github/followers/rupendrakushwaha389-coder?label=Followers&style=flat-square&color=red" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/rupendrakushwaha389-coder?label=Stars&style=flat-square&color=red" alt="GitHub Stars" />
 </p>
-
----
-
 ## 🚀 About Me
 
 > Building modern, responsive and reliable web applications with a focus on **clean UI, solid backend logic and practical solutions.**
@@ -43,26 +40,6 @@
   <img src="https://skillicons.dev/icons?i=sqlserver,git,github,visualstudio,vscode" />
 </p>
 
----
-
-## 📚 Currently Learning
-
-```text
-Data Structures & Algorithms
-          ↓
-     Problem Solving
-          ↓
-       C# & .NET
-          ↓
-     ASP.NET Core
-          ↓
- Full-Stack Development
-```
-
----
-
-
-
 ## 🚀 What I Build
 
 ```text
@@ -74,7 +51,4 @@ Data Structures & Algorithms
 📋 Management Systems
 🔗 REST APIs
 🎨 Modern Responsive Interfaces
-```
-
----
 
