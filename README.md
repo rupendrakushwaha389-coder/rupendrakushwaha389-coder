@@ -39,127 +39,43 @@ My primary focus is **Full-Stack .NET Development**, with an interest in backend
 
 ---
 
-## 🔗 Connect With Me
+🔗 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rupendra-kushwaha-b299a4399">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://github.com/rupendrakushwaha389-coder">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+<p align="center">   <a href="https://www.linkedin.com/in/rupendra-kushwaha-b299a4399">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:YOUR_EMAIL@gmail.com">     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">   </a>   <a href="https://github.com/rupendrakushwaha389-coder">     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">   </a> </p>
 
----
+🛠️ Technical Skills
 
-## 🛠️ Technical Skills
+💻 Programming Languages
 
-### 💻 Programming Languages
+<p>   <img src="https://skillicons.dev/icons?i=cs,cpp,java,js" alt="Programming Languages"> </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,java,js" alt="Programming Languages">
-</p>
+🌐 Frontend Development
 
-### 🌐 Frontend Development
+<p>   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery" alt="Frontend Skills"> </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery" alt="Frontend Skills">
-</p>
+⚙️ Backend & Frameworks
 
-### ⚙️ Backend & Frameworks
+<p>   <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET"> </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET">
-</p>
+<p>   <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC">   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">   <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET">   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core"> </p>
 
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC">
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET">
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core">
-</p>
+🗄️ Database
 
-### 🗄️ Database
+<p>   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"> </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
-</p>
+🔧 Tools & Platforms
 
-### 🔧 Tools & Platforms
+<p>   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" alt="Development Tools"> </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" alt="Development Tools">
-</p>
+📊 GitHub Analytics
 
----
+<p align="center">   <img height="180" src="https://github-readme-stats.vercel.app/api?username=rupendrakushwaha389-coder&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=rupendrakushwaha389-coder&theme=tokyonight&hide_border=true" alt="GitHub Streak"> </p>
 
-## 📊 GitHub Analytics
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupendrakushwaha389-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"> </p>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rupendrakushwaha389-coder&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=rupendrakushwaha389-coder&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</p>
+🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupendrakushwaha389-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages">
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rupendrakushwaha389-coder&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph">
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🏥 CareShift AI</h3>
-      <p align="center">
-        Hospital search and emergency assistance platform concept.
-        <br><br>
-        <strong>Technologies:</strong> ASP.NET Core, SQL Server, AI
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎓 Student Management System</h3>
-      <p align="center">
-        Student registration and record management application.
-        <br><br>
-        <strong>Technologies:</strong> ASP.NET MVC, C#, SQL Server
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🗄️ ADO.NET Applications</h3>
-      <p align="center">
-        Database-driven CRUD applications using stored procedures.
-        <br><br>
-        <strong>Technologies:</strong> C#, ADO.NET, SQL Server
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🌐 Web Development Projects</h3>
-      <p align="center">
-        Responsive websites and practical web development projects.
-        <br><br>
-        <strong>Technologies:</strong> HTML, CSS, Bootstrap, JavaScript
-      </p>
-    </td>
-  </tr>
-</table>
-
----
+<table>   <tr>     <td width="50%">       <h3 align="center">🏥 CareShift AI</h3>       <p align="center">         Hospital search and emergency assistance platform concept.         <br><br>         <strong>Technologies:</strong> ASP.NET Core, SQL Server, AI       </p>     </td>     <td width="50%">       <h3 align="center">🎓 Student Management System</h3>       <p align="center">         Student registration and record management application.         <br><br>         <strong>Technologies:</strong> ASP.NET MVC, C#, SQL Server       </p>     </td>   </tr>   <tr>     <td width="50%">       <h3 align="center">🗄️ ADO.NET Applications</h3>       <p align="center">         Database-driven CRUD applications using stored procedures.         <br><br>         <strong>Technologies:</strong> C#, ADO.NET, SQL Server       </p>     </td>     <td width="50%">       <h3 align="center">🌐 Web Development Projects</h3>       <p align="center">         Responsive websites and practical web development projects.         <br><br>         <strong>Technologies:</strong> HTML, CSS, Bootstrap, JavaScript       </p>     </td>   </tr> </table>
 
 ## 🎯 Current Goals
 
