@@ -4,15 +4,9 @@
 
 <p align="center">   🎓 Diploma in Computer Science & Engineering <br>   🚀 Aspiring .NET Developer <br>   📍 India 🇮🇳 </p>
 
+🚀 <h1>Professional Summary</h1>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rupendrakushwaha389-coder&label=Profile%20Views&color=red&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/rupendrakushwaha389-coder?label=Followers&style=flat-square&color=red" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/rupendrakushwaha389-coder?label=Stars&style=flat-square&color=red" alt="GitHub Stars" />
-</p>
-🚀 Professional Summary
-
-> Building modern, responsive and reliable web applications with a focus on **clean UI, solid backend logic and practical solutions.**
+ <p>Building modern, responsive and reliable web applications with a focus on **clean UI, solid backend logic and practical solutions.</p>
 
 * 🌱 Currently learning **Data Structures & Algorithms**
 * 💻 Working with **C#, ASP.NET Core MVC & JavaScript**
@@ -64,11 +58,9 @@
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=rupendrakushwaha389-coder&show_icons=true&theme=tokyonight&hide_border=true" width="48%"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=rupendrakushwaha389-coder&theme=tokyonight&hide_border=true" width="48%"> </p>
 
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupendrakushwaha389-coder&layout=compact&theme=tokyonight&hide_border=true"> </p>
-🟢 Contribution Graph
 
-<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=rupendrakushwaha389-coder&theme=tokyo-night&hide_border=true"> </p>
 
-📌 Featured Projects
+📌<h1> Featured Projects</h1>
 
 🏥 CareShift AI – Hospital search and emergency assistance platform concept.
 
