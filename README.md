@@ -43,35 +43,45 @@ My primary focus is **Full-Stack .NET Development**, with an interest in backend
 
 <p align="center">   <a href="https://www.linkedin.com/in/rupendra-kushwaha-b299a4399">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:YOUR_EMAIL@gmail.com">     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">   </a>   <a href="https://github.com/rupendrakushwaha389-coder">     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">   </a> </p>
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-💻 Programming Languages
+### 💻 Programming Languages
 
-<p>   <img src="https://skillicons.dev/icons?i=cs,cpp,java,js" alt="Programming Languages"> </p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">
+\</p>
 
-🌐 Frontend Development
+### 🌐 Frontend
 
-<p>   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery" alt="Frontend Skills"> </p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge\&logo=jquery\&logoColor=white)">
+\</p>
 
-⚙️ Backend & Frameworks
+### ⚙️ Backend & Frameworks
 
-<p>   <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET"> </p>
+\<p>   \<img src="[https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)">   \<img src="[https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)">   \<img src="[https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"> \</p>
 
-<p>   <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC">   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">   <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET">   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core"> </p>
+### 🗄️ Databases
 
-🗄️ Database
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)">
+\</p>
 
-<p>   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"> </p>
+### 🔧 Tools & Platforms
 
-🔧 Tools & Platforms
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)">
+\</p>
 
-<p>   <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" alt="Development Tools"> </p>
-
-📊 GitHub Analytics
-
-<p align="center">   <img height="180" src="https://github-readme-stats.vercel.app/api?username=rupendrakushwaha389-coder&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=rupendrakushwaha389-coder&theme=tokyonight&hide_border=true" alt="GitHub Streak"> </p>
-
-<p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupendrakushwaha389-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"> </p>
 
 🚀 Featured Projects
 
